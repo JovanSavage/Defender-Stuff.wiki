@@ -21,11 +21,11 @@ Microsoft Defender Antivirus is compatible with the following editions/versions 
 ## Enable the user interface on Windows Server.
 Microsoft Defender Antivirus is typically installed and operational by default on Windows Server. While the graphical user interface (GUI) may not be automatically installed, it's important to note that the GUI is not mandatory for managing Microsoft Defender Antivirus. Users have the flexibility to utilize PowerShell, Group Policy, or alternative methods for administration. Despite this, some organizations opt for the convenience of the GUI in managing Microsoft Defender Antivirus. To install the GUI, refer to one of the procedures outlined.
 
-**Turn on the GUI using the Add Roles and Features Wizard.**	
+****Turn on the GUI using the Add Roles and Features Wizard.**	**
 1. See [Install roles, role services, and features by using the add Roles and Features Wizard](https://learn.microsoft.com/en-us/windows-server/administration/server-manager/install-or-uninstall-roles-role-services-or-features#install-roles-role-services-and-features-by-using-the-add-roles-and-features-wizard), and use the Add Roles and Features Wizard.
 2. When you get to the Features step of the wizard, under Windows Defender Features, select the GUI for Windows Defender option.
 
-**Turn on the GUI using PowerShell.**
+****Turn on the GUI using PowerShell.****
 1. On your Windows Server, open Windows PowerShell as an administrator.
 2. Run the following PowerShell cmdlet: `Install-WindowsFeature -Name Windows-Defender-GUI`
 
